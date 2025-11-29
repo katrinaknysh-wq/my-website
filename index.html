@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Репетитор по английскому</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: #ffecd2;
+      --bg2: #fcb69f;
+      --accent1: #ff6b6b;
+      --accent2: #ffdd57;
+      --card:#ffffffcc;
+      --muted:#444;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(135deg,var(--bg1) 0%, var(--bg2) 100%);
+      -webkit-font-smoothing:antialiased;
+      color:var(--muted);
+      line-height:1.4;
+      padding:24px;
+    }
+    .container{max-width:1100px;margin:0 auto}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;padding:18px 0;
+    }
+    .logo{
+      display:flex;align-items:center;gap:12px;
+    }
+    .logo-mark{
+      width:56px;height:56px;border-radius:12px;display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--accent1),#ff9a9e);
+      color:white;font-weight:800;font-family:'Poppins',sans-serif;font-size:20px;box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    }
+    nav a{margin-left:14px;text-decoration:none;color:rgba(0,0,0,0.6);font-weight:600}
+
+    .hero{
+      margin-top:18px;background:var(--card);border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    }
+    .hero h1{font-family:'Poppins',sans-serif;margin:0;font-size:34px;color:#333}
+    .lead{margin-top:10px;font-size:16px;color:#555}
+    .cta-row{display:flex;gap:12px;margin-top:18px}
+    .btn{padding:12px 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+    .btn-primary{background:linear-gradient(90deg,var(--accent1),#ff8a65);color:white}
+    .btn-ghost{background:transparent;border:2px solid rgba(0,0,0,0.06)}
+
+    .card-cta{background:linear-gradient(180deg,#fff,#fff);border-radius:12px;padding:18px;}
+    .profile{display:flex;gap:14px;align-items:center}
+    .avatar{width:88px;height:88px;border-radius:14px;background:linear-gradient(135deg,#ffd4d4,#ffd5a6);display:grid;place-items:center;font-weight:800;font-family:'Poppins';color:#6b2a2a}
+    .small{font-size:14px;color:#666}
+
+    .features{display:flex;gap:14px;margin-top:18px;flex-wrap:wrap}
+    .feature{flex:1 1 150px;background:linear-gradient(90deg,rgba(255,255,255,0.9),#ffffff);padding:14px;border-radius:12px;box-shadow:0 6px 12px rgba(0,0,0,0.05)}
+    .feature h4{margin:0 0 6px 0}
+
+    section{margin-top:24px}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+
+    .testimonials{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .testimonial{background:rgba(255,255,255,0.6);padding:14px;border-radius:12px}
+
+    footer{margin-top:26px;padding:18px;border-radius:12px;background:rgba(255,255,255,0.12);display:flex;justify-content:space-between;align-items:center}
+
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .testimonials{grid-template-columns:1fr}
+      nav{display:none}
+    }
+    /* subtle animations */
+    .logo-mark{transform:translateY(0);transition:transform .4s ease}
+    .logo-mark:hover{transform:translateY(-6px)}
+    .btn-primary{transition:transform .18s ease, box-shadow .18s ease}
+    .btn-primary:active{transform:translateY(2px)}
+
+    /* contact form */
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.08);font-size:14px}
+    textarea{min-height:90px}
+
+    .price-badge{background:linear-gradient(90deg,#fff6e6,#fff);padding:10px;border-radius:12px;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-mark">Ч</div>
+        <div>
+          <div style="font-weight:800">Читаем по-английски с нуля</div>
+          <div style="font-size:13px;color:rgba(0,0,0,0.55)">Репетитор — обучение чтению и грамматике для младших школьников</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#lessons">Уроки</a>
+        <a href="#prices">Цены</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Весело. Ярко. Понятно — английский для детей от 6 до 12 лет</h1>
+          <p class="lead">Индивидуальные и групповые занятия с акцентом на чтение, говорение и стимулирующее игровое обучение. Помогаю школьникам быстро уверенно читать,говорить и понимать.</p>
+
+          <div class="cta-row">
+            <button class="btn btn-primary" onclick="location.href='#contact'">Записаться на пробный урок</button>           
+          </div>
+
+          <div class="features">
+            <div class="feature">
+              <h4>Индивидуальный подход</h4>
+              <div class="small">Программа под уровень ребёнка — никаких скучных занятий.</div>
+            </div>
+            <div class="feature">
+              <h4>Игровые методики</h4>
+              <div class="small">Игры, песни и карточки для закрепления навыков.</div>
+            </div>
+            <div class="feature">
+              <h4>Гибкий график</h4>
+              <div class="small">Утренние, дневные и вечерние слоты — удобно родителям.</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card-cta">
+          <div class="profile">
+            <div class="avatar">Е</div>
+            <div>
+              <div style="font-weight:800">Екатерина — репетитор английского</div>
+              <div class="small">Опыт работы 16 лет • </div>
+            </div>
+          </div>
+
+          <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div class="small">Пробный урок</div>
+              <div style="font-weight:800;font-size:20px">400 ₽ 20 минут</div>
+            </div>
+            <div class="price-badge">Онлайн</div>
+          </div>
+
+         
+
+          <div style="margin-top:10px;font-size:13px;color:#666">Телефон: <a href="tel:+70000000000">+7 (920) 596-90-52</a><br>Vk: <a href="mailto:anna@example.com">https://vk.com/knyshkate</a></div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <h2 style="font-family:'Poppins',sans-serif">Обо мне</h2>
+        <div class="grid-3" style="margin-top:8px">
+          <div style="background:rgba(255,255,255,0.6);padding:12px;border-radius:12px">Я — учитель с 16 летним опытом, помогаю детям с нуля научиться читать по-английски, расширяю словарный запас и повышаю уверенность в устной речи.</div>
+          <div style="background:rgba(255,255,255,0.6);padding:12px;border-radius:12px">Методы: коммуникативная методика,фонетические упражнения, чтение по фониксам, игровые активности, адаптированные тексты.</div>
+          <div style="background:rgba(255,255,255,0.6);padding:12px;border-radius:12px">Результат: дети начинают читать с уверенностью, говорить на английском и получать удовольствие от изучения английского языка.</div>
+        </div>
+      </section>
+
+     
+      <section id="prices">
+        <h2 style="font-family:'Poppins',sans-serif;margin-top:18px">Цены</h2>
+        <div class="grid-3" style="margin-top:12px">
+          <div style="background:rgba(255,255,255,0.7);padding:14px;border-radius:12px;text-align:center">
+            <div style="font-weight:800;font-size:18px">Индивидуально</div>
+            <div class="small">60 мин — 1300 ₽</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.7);padding:14px;border-radius:12px;text-align:center">
+            <div style="font-weight:800;font-size:18px">Групповые</div>
+            <div class="small">45 мин — 500 ₽ / чел</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.7);padding:14px;border-radius:12px;text-align:center">
+            <div style="font-weight:800;font-size:18px">Курс чтения</div>
+            <div class="small">8 занятий — 10000 ₽</div>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:18px">
+        <h2 style="font-family:'Poppins',sans-serif">Отзывы</h2>
+        <div class="testimonials" style="margin-top:12px">
+          <div class="testimonial">
+            <strong>Мария, мама 2 класса</strong>
+            <div class="small">— Мой сын начал читать и стал увереннее. Занятия очень продуктивные.</div>
+          </div>
+          <div class="testimonial">
+            <strong>Ольга, мама 1 класса</strong>
+            <div class="small">— Отличный подход к детям, много игр и красочных материалов.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <h2 style="font-family:'Poppins',sans-serif">Контакты</h2>
+       
+
+          <div style="background:rgba(255,255,255,0.5);padding:16px;border-radius:12px">
+            <h4>Контакты</h4>
+            <div class="small">Тел: <a href="tel:+70000000000">+7 (920) 596-90-52</a></div>
+            <div class="small">Vk: <a href="mailto:anna@example.com">https://vk.com/knyshkate</a></div>
+            <div class="small" style="margin-top:8px">Рабочие дни: Пн-Пт • 9:00 — 20:00</div>
+            <div style="margin-top:12px;font-size:13px;color:#666">Занятия провожу на платформе "взнания".</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <strong>Английский с нуля</strong> — Репетитор Екатерина</div>
+      <div style="font-size:13px;color:#444">Весело и продуктивно изучаем английский</div>
+    </footer>
+  </div>
+
+  <script>
+    // маленькая плавность при переходах
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
